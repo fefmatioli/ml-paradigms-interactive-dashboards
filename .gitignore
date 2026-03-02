@@ -1,0 +1,19 @@
+# Ambiente
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs/SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
